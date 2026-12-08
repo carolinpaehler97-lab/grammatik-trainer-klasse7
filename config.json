@@ -4,6 +4,10 @@
     "Prädikat",
     "Akkusativobjekt",
     "Dativobjekt",
-    "Genitivobjekt"
+    "Genitivobjekt",
+    "Temporaladverbiale",
+    "Lokaladverbiale",
+    "Modaladverbiale",
+    "Kausaladverbiale"
   ]
 }
